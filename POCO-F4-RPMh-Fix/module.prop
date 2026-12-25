@@ -1,0 +1,6 @@
+id=rpmh-fix
+name=RPMh panic fix (bus speed lock)
+version=v1
+versionCode=1
+author=local
+description=Holds CPU/LLCC/DDR bus speed at max (test for rpmh-rsc.c:773 panic). Tap Action after each restart.
